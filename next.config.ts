@@ -1,9 +1,12 @@
 import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return [{ source: '/landing', destination: '/Aireceptionist', permanent: true }];
+  },
   async rewrites() {
     return {
-      beforeFiles: [{ source: '/landing', destination: '/landing/index.html' }],
+      beforeFiles: [{ source: '/Aireceptionist', destination: '/Aireceptionist/index.html' }],
     };
   },
 };
