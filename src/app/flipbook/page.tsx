@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import {ArrowRight,BookOpen,Check,Globe,LayoutPanelTop,Share2,Smartphone, Sparkles} from 'lucide-react';
 import {Booking,CTA,Eyebrow,FAQ,SectionHeading} from '@/components/Site';
 import {FlipbookHeroDemo,FlipbookPortfolio} from '@/components/FlipbookDesign';
-import {FlipbookFooter,FlipbookHeader} from '@/components/FlipbookChrome';
+import {FlipbookFooter,FlipbookFloatingCTA,FlipbookHeader} from '@/components/FlipbookChrome';
 
 export const metadata:Metadata={
   title:{absolute:'Professional Digital Flipbook Design | Daisi'},
@@ -114,5 +114,6 @@ export default function FlipbookDesignPage(){
 
     <div className="wrap flipbook-final-cta" id="contact"><CTA title="Have a Publication in Mind? Let’s Bring It to Life." copy="Whether you need a product catalogue, business brochure, fashion lookbook, children’s journal, or something completely different, let’s create a digital publication that represents your brand beautifully." buttonLabel="Start Your Flipbook Project" secondaryHref="https://wa.me/message/V3GWXZBGAUOBI1" whatsappNumber="+234 907 873 3973"/></div>
     <FlipbookFooter/>
+    <FlipbookFloatingCTA/>
   </>;
 }

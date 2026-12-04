@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import {ArrowUpRight, Menu} from 'lucide-react';
+import {ArrowUpRight, Menu, MessageCircle} from 'lucide-react';
 import {calendly} from '@/data/content';
 
 const sectionLinks=[
@@ -39,8 +39,11 @@ export function FlipbookFooter(){
     <div className="footer-main">
       <div className="flipbook-footer-brand"><Link href="/flipbook" className="brand" aria-label="Daisi Flipbook Design home"><span className="brand-mark">d.</span><span>Daisi</span></Link></div>
       <div className="flipbook-footer-sections"><b>Flipbook sections</b>{sectionLinks.map(([label,href])=><a href={href} key={href}>{label}</a>)}</div>
-      <div className="flipbook-footer-contact"><b>Contact</b><a href="#contact">Contact Daisi</a><DiscoveryLink/></div>
     </div>
     <div className="footer-bottom"><span>© {new Date().getFullYear()} Daisi</span></div>
   </footer>;
+}
+
+export function FlipbookFloatingCTA(){
+  return <a className="flipbook-chat-cta" href={calendly} target="_blank" rel="noopener noreferrer"><MessageCircle size={19}/><span>Book a Discovery Call</span><ArrowUpRight size={15}/></a>;
 }
