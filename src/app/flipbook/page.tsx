@@ -6,7 +6,7 @@ import {FlipbookHeroDemo,FlipbookPortfolio} from '@/components/FlipbookDesign';
 export const metadata:Metadata={
   title:{absolute:'Professional Digital Flipbook Design | Daisi'},
   description:'Daisi creates professional interactive digital flipbooks, product catalogues, business brochures, fashion lookbooks, children’s journals, real estate publications, and more.',
-  alternates:{canonical:'/flipbook-design'},
+  alternates:{canonical:'/flipbook'},
 };
 
 const industries=[

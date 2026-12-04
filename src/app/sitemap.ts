@@ -3,7 +3,7 @@ import {services,articles,cases} from '@/data/content';
 import {siteUrl} from '@/lib/site';
 
 export default function sitemap():MetadataRoute.Sitemap {
-  const pages=['/','/about','/services','/portfolio','/insights','/contact','/flipbook-design'];
+  const pages=['/','/about','/services','/portfolio','/insights','/contact','/flipbook'];
   const entries:MetadataRoute.Sitemap=[
     ...pages.map(path=>({url:new URL(path,siteUrl).toString(),changeFrequency:'monthly' as const,priority:path==='/'?1:.7})),
     ...services.map(item=>({url:new URL(`/${item.slug}`,siteUrl).toString(),changeFrequency:'monthly' as const,priority:.8})),
