@@ -204,14 +204,3 @@ body:has(.flipbook-hero) .flipbook-footer-contact .button{margin-top:2px}
   body:has(.flipbook-hero) .flipbook-footer-contact{grid-column:auto}
 }
 
-/* Site-wide type sizes requested for desktop and mobile. */
-body h1{font-size:75px!important}
-body h2{font-size:48px!important}
-body p{font-size:17px!important}
-body .hero-lead,body .flipbook-hero-lead{font-size:20px!important}
-@media(max-width:720px){
-  body h1{font-size:45px!important}
-  body h2{font-size:49px!important}
-  body p{font-size:18px!important}
-  body .hero-lead,body .flipbook-hero-lead{font-size:18px!important}
-}
