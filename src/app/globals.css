@@ -204,3 +204,16 @@ body:has(.flipbook-hero) .flipbook-footer-contact .button{margin-top:2px}
   body:has(.flipbook-hero) .flipbook-footer-contact{grid-column:auto}
 }
 
+/* Balanced site-wide heading and reading sizes. */
+body{font-size:16px}
+body h1{font-size:60px!important}
+body h2{font-size:40px!important}
+body .hero-lead,body .flipbook-hero-lead{font-size:18px!important}
+body .flipbook-hero-page h2{font-size:29px!important}
+@media(max-width:720px){
+  body h1{font-size:38px!important}
+  body h2{font-size:30px!important}
+  body .hero-lead,body .flipbook-hero-lead{font-size:16px!important}
+  body .flipbook-hero-page h2{font-size:22px!important}
+}
+
