@@ -110,3 +110,79 @@ img{max-width:100%}
 /* Keep shared-site branding intact elsewhere; simplify it on the flipbook page. */
 body:has(.flipbook-hero) .header .brand small,body:has(.flipbook-hero) .footer .brand small{display:none}
 body:has(.flipbook-hero) .footer .footer-main>div:first-child>a.text-link{display:none}
+
+/* Mobile layout for the flipbook page only. */
+@media(max-width:1050px){
+  body:has(.flipbook-hero) .flipbook-hero{grid-template-columns:minmax(0,1fr);gap:34px;padding:58px 0 50px}
+  body:has(.flipbook-hero) .flipbook-hero-copy{max-width:760px}
+  body:has(.flipbook-hero) .flipbook-hero-demo{width:100%;max-width:720px;margin-inline:auto;transform:none}
+  body:has(.flipbook-hero) .flipbook-industry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body:has(.flipbook-hero) .flipbook-format-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:820px){
+  body:has(.flipbook-hero) .header{width:calc(100% - 32px);height:72px;gap:12px}
+  body:has(.flipbook-hero) .header .nav,body:has(.flipbook-hero) .header>.button{display:none}
+  body:has(.flipbook-hero) .mobile-nav{display:block;position:relative;z-index:20}
+  body:has(.flipbook-hero) .mobile-nav>summary{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:5px;cursor:pointer;list-style:none;color:var(--ink)}
+  body:has(.flipbook-hero) .mobile-nav>summary::-webkit-details-marker{display:none}
+  body:has(.flipbook-hero) .mobile-nav>summary svg{width:21px;height:21px}
+  body:has(.flipbook-hero) .mobile-nav>div{position:absolute;top:calc(100% + 12px);right:0;width:min(290px,calc(100vw - 32px));padding:12px;display:grid;gap:2px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 35px #2029231a}
+  body:has(.flipbook-hero) .mobile-nav>div>a:not(.button){padding:10px 11px;border-bottom:1px solid var(--line);font-size:14px}
+  body:has(.flipbook-hero) .mobile-nav>div>.button{margin-top:8px;white-space:normal;text-align:center}
+  body:has(.flipbook-hero) .section{padding-block:64px}
+  body:has(.flipbook-hero) .flipbook-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body:has(.flipbook-hero) .flipbook-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body:has(.flipbook-hero) .flipbook-portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  body:has(.flipbook-hero) .flipbook-work-copy{padding:13px}
+  body:has(.flipbook-hero) .flipbook-work-copy h3{font-size:16px;overflow-wrap:anywhere}
+  body:has(.flipbook-hero) .flipbook-work-meta{flex-wrap:wrap}
+  body:has(.flipbook-hero) .flipbook-filter-list{gap:8px}
+  body:has(.flipbook-hero) .flipbook-filter-list button{min-height:40px;padding:8px 10px}
+  body:has(.flipbook-hero) .flipbook-final-cta .cta-band{margin:8px 0 48px;padding:30px 26px;flex-direction:column;align-items:stretch;gap:22px}
+  body:has(.flipbook-hero) .flipbook-final-cta .cta-actions .button{white-space:normal;text-align:center}
+  body:has(.flipbook-hero) .footer{padding:48px 24px 18px}
+  body:has(.flipbook-hero) .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+  body:has(.flipbook-hero) .footer-main>div:first-child{grid-row:auto}
+}
+@media(max-width:480px){
+  body:has(.flipbook-hero) .wrap{width:calc(100% - 32px)}
+  body:has(.flipbook-hero) .flipbook-hero{padding:42px 0 38px;gap:26px}
+  body:has(.flipbook-hero) .flipbook-hero h1{font-size:clamp(38px,10.5vw,46px);line-height:1.08;overflow-wrap:anywhere}
+  body:has(.flipbook-hero) .flipbook-hero-lead{font-size:15px;line-height:1.7}
+  body:has(.flipbook-hero) .flipbook-hero-actions{align-items:stretch;flex-direction:column;gap:14px}
+  body:has(.flipbook-hero) .flipbook-hero-actions>.button{width:100%;white-space:normal;text-align:center}
+  body:has(.flipbook-hero) .flipbook-secondary-link{min-height:42px;justify-content:center}
+  body:has(.flipbook-hero) .flipbook-hero-proof{gap:10px 16px;font-size:10px}
+  body:has(.flipbook-hero) .flipbook-hero-spread{min-height:270px}
+  body:has(.flipbook-hero) .flipbook-hero-page{padding:15px 12px}
+  body:has(.flipbook-hero) .flipbook-hero-page h2{font-size:22px}
+  body:has(.flipbook-hero) .flipbook-hero-page h3{font-size:19px;margin:20px 0 10px}
+  body:has(.flipbook-hero) .flipbook-hero-page p{font-size:9px}
+  body:has(.flipbook-hero) .flipbook-page-note{font-size:6px}
+  body:has(.flipbook-hero) .flipbook-demo-topbar{gap:8px;font-size:7px;letter-spacing:.07em}
+  body:has(.flipbook-hero) .flipbook-preview-tag{font-size:6px}
+  body:has(.flipbook-hero) .section{padding-block:50px}
+  body:has(.flipbook-hero) .section-heading{margin-bottom:28px}
+  body:has(.flipbook-hero) .flipbook-industry-grid,body:has(.flipbook-hero) .flipbook-format-grid{grid-template-columns:1fr;gap:12px}
+  body:has(.flipbook-hero) .flipbook-industry-card{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:stretch}
+  body:has(.flipbook-hero) .flipbook-industry-card>img{height:100%;min-height:142px}
+  body:has(.flipbook-hero) .flipbook-industry-copy{padding:13px}
+  body:has(.flipbook-hero) .flipbook-industry-copy h3{font-size:14px}
+  body:has(.flipbook-hero) .flipbook-industry-copy p{font-size:10px}
+  body:has(.flipbook-hero) .flipbook-industry-copy>span{font-size:8px;overflow-wrap:anywhere}
+  body:has(.flipbook-hero) .flipbook-format-card{min-height:0;padding:17px}
+  body:has(.flipbook-hero) .flipbook-format-card h3{margin:10px 0 6px}
+  body:has(.flipbook-hero) .flipbook-portfolio-grid{grid-template-columns:1fr;gap:14px}
+  body:has(.flipbook-hero) .flipbook-work-card{max-width:none}
+  body:has(.flipbook-hero) .flipbook-work-copy{padding:15px}
+  body:has(.flipbook-hero) .flipbook-work-copy h3{font-size:18px}
+  body:has(.flipbook-hero) .flipbook-filter-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  body:has(.flipbook-hero) .flipbook-filter-list button{padding-inline:7px;font-size:12px}
+  body:has(.flipbook-hero) .fb-card-actions{gap:22px;flex-wrap:wrap}
+  body:has(.flipbook-hero) .flipbook-benefit-grid,body:has(.flipbook-hero) .flipbook-process-grid{grid-template-columns:1fr;gap:14px}
+  body:has(.flipbook-hero) .flipbook-benefit{min-height:0;padding:18px}
+  body:has(.flipbook-hero) .flipbook-process-step{padding:14px 0}
+  body:has(.flipbook-hero) .flipbook-final-cta .cta-band{padding:25px 19px}
+  body:has(.flipbook-hero) .footer{padding:40px 16px 16px}
+  body:has(.flipbook-hero) .footer-main{grid-template-columns:1fr;gap:24px}
+}
