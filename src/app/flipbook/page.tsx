@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import {ArrowRight,BookOpen,Check,Globe,LayoutPanelTop,Share2,Smartphone, Sparkles} from 'lucide-react';
 import {Booking,CTA,Eyebrow,FAQ,SectionHeading} from '@/components/Site';
 import {FlipbookHeroDemo,FlipbookPortfolio} from '@/components/FlipbookDesign';
+import {FlipbookFooter,FlipbookHeader} from '@/components/FlipbookChrome';
 
 export const metadata:Metadata={
   title:{absolute:'Professional Digital Flipbook Design | Daisi'},
@@ -61,6 +62,7 @@ const flipbookFaqs:[string,string][]=[
 
 export default function FlipbookDesignPage(){
   return <>
+    <FlipbookHeader/>
     <section className="flipbook-hero wrap">
       <div className="flipbook-hero-copy">
         <Eyebrow>Flipbook design · Digital publications</Eyebrow>
@@ -91,7 +93,7 @@ export default function FlipbookDesignPage(){
       </div>
     </section>
 
-    <section className="section section-dark">
+    <section className="section section-dark" id="benefits">
       <div className="wrap">
         <SectionHeading eyebrow="Why choose Daisi" title="Make Your Content an Experience Worth Exploring." copy="Professional flipbook design can make useful content more inviting, easier to share and more enjoyable to browse."/>
         <div className="flipbook-benefit-grid">{benefits.map(({icon:Icon,title,copy})=><article className="flipbook-benefit" key={title}><span><Icon size={19}/></span><h3>{title}</h3><p>{copy}</p></article>)}</div>
@@ -110,6 +112,7 @@ export default function FlipbookDesignPage(){
       </div>
     </section>
 
-    <div className="wrap flipbook-final-cta"><CTA title="Have a Publication in Mind? Let’s Bring It to Life." copy="Whether you need a product catalogue, business brochure, fashion lookbook, children’s journal, or something completely different, let’s create a digital publication that represents your brand beautifully." buttonLabel="Start Your Flipbook Project" secondaryHref="https://wa.me/message/V3GWXZBGAUOBI1" whatsappNumber="+234 907 873 3973"/></div>
+    <div className="wrap flipbook-final-cta" id="contact"><CTA title="Have a Publication in Mind? Let’s Bring It to Life." copy="Whether you need a product catalogue, business brochure, fashion lookbook, children’s journal, or something completely different, let’s create a digital publication that represents your brand beautifully." buttonLabel="Start Your Flipbook Project" secondaryHref="https://wa.me/message/V3GWXZBGAUOBI1" whatsappNumber="+234 907 873 3973"/></div>
+    <FlipbookFooter/>
   </>;
 }
