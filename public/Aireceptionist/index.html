@@ -69,6 +69,49 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;max-width:19em}
 .two h3{font-size:20px;margin-bottom:12px}
 .two ul{margin:0;padding-left:18px;color:var(--ink2)}
 .two li{margin:7px 0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:20px 0 0;padding:0;list-style:none;color:var(--ink2);font-size:13px}
+.checks li::before{content:"\2713";color:var(--sage);font-weight:700;margin-right:8px}
+.hero-tagline{margin:0 0 22px;color:var(--sage);font-style:italic;font-weight:600}
+.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.service-grid .card{padding:26px}
+.service-grid h3{font-size:20px;margin-bottom:8px}
+.service-grid p{margin:0 0 12px;color:var(--muted)}
+.service-grid ul,.commitments ul,.report ul{padding-left:18px;margin:10px 0 0;color:var(--ink2)}
+.service-grid li,.commitments li,.report li{margin:6px 0}
+.after-cards{margin:22px 0 0;color:var(--ink2)}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-top:32px}
+.report{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 16px 36px rgba(25,43,40,.06)}
+.report-head{display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 15px Manrope,sans-serif}
+.sample{background:var(--sage2);color:var(--sage);border-radius:999px;padding:4px 10px;font:700 11px "DM Sans",sans-serif}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.stats div{background:var(--cream);border-radius:12px;padding:12px}
+.stats strong{display:block;font:700 24px Manrope,sans-serif;color:var(--sage)}
+.stats span{font-size:12px;color:var(--muted)}
+.report h3{font-size:15px;margin-top:14px}
+.report-foot{font-size:12px;color:var(--muted);margin:14px 0 0}
+.demo-prompt{background:#20362f;border:1px solid #38504a;border-radius:18px;padding:24px;color:#e9efe9}
+.demo-prompt h3{color:#fff;font-size:20px}
+.demo-prompt p,.demo-prompt li{color:#c7d5cb}
+.demo-prompt ol{padding-left:21px}
+.demo-prompt li{margin:8px 0}
+.demo-prompt a{color:#fff;font-weight:600}
+.pilot{position:relative;margin-top:26px;padding:28px;border:2px solid var(--sage);background:#f7fbf6}
+.pilot-tag{display:inline-block;background:var(--sage);color:#fff;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700}
+.pilot h3{font:700 23px Manrope,sans-serif;margin-top:12px}
+.pilot-price{font:700 30px Manrope,sans-serif;margin:8px 0}
+.pilot ul{columns:2;padding-left:18px;color:var(--ink2)}
+.pilot li{break-inside:avoid;margin:6px 0}
+.pilot-note{font-weight:700;color:var(--ink);margin:16px 0}
+.usage-note{color:var(--muted);font-size:13px;margin:18px 0 0}
+.founder{display:grid;grid-template-columns:180px 1fr;gap:30px;align-items:center;margin-top:30px}
+.founder img{width:180px;height:180px;object-fit:cover;border-radius:50%;background:var(--sage2)}
+.founder h3{font-size:24px;margin-bottom:12px}
+.founder p{color:var(--ink2);max-width:55em}
+.founder-links{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;color:var(--sage)}
+.commitments{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.commitments .card{padding:22px}
+.commitments h3{font-size:17px;margin-bottom:8px}
+.commitments p{margin:0;color:var(--muted);font-size:14px}
 .dark{background:var(--navy);color:#e9efe9}
 .dark h2,.dark h3{color:#fff}
 .dark .eyebrow{color:#b5cfb7}
@@ -134,6 +177,8 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 .cd{margin-left:0}
 }
 @media (max-width:600px){.grid,.proc,.fcols{grid-template-columns:1fr}.row .button{flex:1 1 100%}.deal{padding:16px}.cd div{min-width:52px}}
+@media (max-width:860px){.proof{grid-template-columns:1fr}.commitments{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.service-grid,.commitments{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.pilot ul{columns:1}.founder{grid-template-columns:1fr;text-align:center}.founder img{margin:0 auto}.founder-links{justify-content:center}.stats strong{font-size:21px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orb.talking{animation:none}}
 </style>
 </head>
@@ -151,16 +196,18 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 
 <div class="hero"><div class="wrap">
 <div>
-<span class="eyebrow">AI receptionist + automation</span>
-<h1>Never miss another call, booking, or lead.</h1>
-<p class="lead">Daisi builds an AI receptionist that answers every call and message, books appointments and follows up with leads, then automates the repeat work behind it. Set up for you, connected to your tools and tested before it goes live.</p>
-<div class="row"><a class="button" href="https://calendly.com/daisiautomate">Book a call</a><a class="button button-outline" href="#demo">Try the live demo</a></div>
+<span class="eyebrow">Missed-call recovery for plumbing, home services and dental practices</span>
+<h1>Turn the calls your team can't reach into booked customers.</h1>
+<p class="lead">I set up an AI receptionist that answers your overflow and after-hours calls, books or captures each customer under your rules, and passes anything urgent to a person. Every Friday, you see exactly what happened to each call.</p>
+<p class="hero-tagline">Software vendors sell minutes. I report recovered customers.</p>
+<div class="row"><a class="button" href="mailto:daisifaithayomide001@gmail.com?subject=AUDIT&amp;body=Business%20name%3A%0D%0AWebsite%3A%0D%0APhone%20number%3A%0D%0AOpening%20hours%3A%0D%0ABooking%20system%3A">Get your complimentary missed-call audit</a><a class="button button-outline" href="#demo">Try the live demo</a></div>
+<ul class="checks"><li>Your team keeps the calls they can take</li><li>Keep your existing number</li><li>Tested with you before launch</li><li>Month-to-month after the pilot</li></ul>
 </div>
 <div class="card call" role="img" aria-label="Sample conversation where the AI receptionist books an after-hours appointment">
 <div class="top"><span>Incoming call, 6:42 PM</span><span>After hours</span></div>
 <div class="msg ai">Thanks for calling Bright Smile Dental. How can I help?</div>
 <div class="msg cx">I’ve got a toothache. Can I come in?</div>
-<div class="msg ai">I’m sorry you’re hurting. Dr. Patel has 8:30 tomorrow. Shall I book it?</div>
+<div class="msg ai">Sounds painful. I can book Dr. Patel at 8:30am, or have someone from the team call you back tonight. Which would you prefer?</div>
 <div class="msg cx">Yes please.</div>
 <span class="tag">Booked, confirmation text sent</span>
 </div>
@@ -168,22 +215,13 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 
 <section class="alt" id="who"><div class="wrap">
 <span class="eyebrow">Who it’s for</span>
-<h2>Built for businesses where every call is revenue</h2>
-<div class="grid">
-<div class="card"><h3>HVAC</h3><p>Emergency repair calls, quote requests and maintenance bookings, even at 2 AM.</p></div>
-<div class="card"><h3>Plumbing</h3><p>Burst pipes and blocked drains answered instantly, with jobs booked before a rival picks up.</p></div>
-<div class="card"><h3>Heating</h3><p>Boiler and furnace breakdowns triaged, urgent jobs flagged, service visits scheduled.</p></div>
-<div class="card"><h3>Healthcare, dental and wellness clinics</h3><p>After-hours calls, new-patient bookings, reminders and fewer no-shows.</p></div>
-<div class="card"><h3>Real estate and property management</h3><p>Property inquiries, viewing bookings and maintenance requests handled at any hour.</p></div>
-<div class="card"><h3>Legal firms and high-ticket B2B</h3><p>Clean intake, qualified leads and consultations booked before a competitor responds.</p></div>
-<div class="card"><h3>Hospitality</h3><p>Reservations, room inquiries and guest questions answered instantly.</p></div>
-<div class="card"><h3>Salons</h3><p>Bookings, reschedules and cancellations while your team stays with clients.</p></div>
-<div class="card"><h3>Automotive repair</h3><p>Quote requests, service bookings and status updates without interrupting the workshop.</p></div>
+<h2>Built for businesses where one missed call is a lost customer</h2>
+<p class="sub">I focus on two kinds of business, so your receptionist is set up by someone who already knows your calls.</p>
+<div class="service-grid">
+<div class="card"><h3>Plumbing and home services</h3><p>Burst pipes at 9pm, blocked drains on a Sunday, quote requests while you're on a job.</p><ul><li>Books jobs that fit your service area and rules</li><li>Flags emergencies and passes them to your on-call person</li><li>Creates a clear callback, with an owner, for everything else</li></ul></div>
+<div class="card"><h3>Dental and healthcare practices</h3><p>New-patient calls at lunch, after hours, or while the front desk is with a patient.</p><ul><li>Captures new-patient requests your team can confirm next morning</li><li>Sends patients in pain to a person, fast</li><li>Covers overflow and after hours only; your front desk stays in charge</li></ul></div>
 </div>
-<h3 class="chips-h">And other local businesses</h3>
-<ul class="chips">
-<li>Electricians</li><li>Roofers</li><li>Landscapers</li><li>Cleaning services</li><li>Pest control</li><li>Locksmiths</li><li>Garage door repair</li><li>Painters</li><li>Moving companies</li><li>Chiropractors</li><li>Physiotherapists</li><li>Med spas</li><li>Veterinary clinics</li><li>Barbershops</li><li>Restaurants</li><li>Fitness studios</li><li>Accountants</li><li>Insurance agents</li><li>Photographers</li><li>Tutors and schools</li>
-</ul>
+<p class="after-cards">Also working with HVAC, electricians, roofers, salons, clinics, real estate and other phone-first local businesses. <a href="mailto:daisifaithayomide001@gmail.com?subject=AUDIT&amp;body=Business%20name%3A%0D%0AWebsite%3A%0D%0APhone%20number%3A%0D%0AOpening%20hours%3A%0D%0ABooking%20system%3A">Ask for an audit</a> to see if it fits yours.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -195,13 +233,21 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 
 <section class="alt" id="how"><div class="wrap">
 <span class="eyebrow">How it works</span>
-<h2>Live in weeks, without you learning new software</h2>
+<h2>Live in about a week, without you learning new software</h2>
 <ol class="proc">
 <li><h3>Discover</h3><p>We learn your hours, services, tone and the questions callers ask most.</p></li>
 <li><h3>Build</h3><p>We create your receptionist and the automations behind it.</p></li>
 <li><h3>Connect</h3><p>We link your calendar, phone line and tools, then test with tricky calls.</p></li>
 <li><h3>Launch and improve</h3><p>It goes live, you review every call and we keep refining it.</p></li>
 </ol>
+</div></section>
+
+<section><div class="wrap">
+<span class="eyebrow">Proof every week</span>
+<h2>You never have to wonder if it's working</h2>
+<p class="sub">Every Friday you get a one-page report built from your real call logs.</p>
+<div class="proof"><div><ul><li>Calls answered that would have been missed</li><li>Bookings made and callbacks created, with who owns each one</li><li>Urgent calls passed to a person</li><li>Anything that went wrong, and what I fixed</li></ul><p class="after-cards">Weekly for the first month, then a monthly review together.</p></div>
+<div class="report"><div class="report-head"><span>Weekly report · Example Plumbing Co.</span><span class="sample">Sample</span></div><div class="stats"><div><strong>23</strong><span>after-hours calls answered</span></div><div><strong>9</strong><span>jobs booked</span></div><div><strong>6</strong><span>callbacks created</span></div><div><strong>2</strong><span>urgent calls passed on</span></div></div><h3>Fixed this week</h3><ul><li>Weekend call-out fee answer added after your approval</li><li>Out-of-area booking rule tightened and retested</li></ul><p class="report-foot">Illustrative figures to show the format. Your report uses your own call logs.</p></div></div>
 </div></section>
 
 <section id="included"><div class="wrap">
@@ -226,12 +272,13 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 <div id="tx" aria-live="off"></div>
 <p style="color:#8fa89c;font-size:12px;margin:16px 0 0">Sample data only, so please don’t share real personal details. Calls end after 3 minutes.</p>
 </div>
+<div><div class="demo-prompt"><h3>Try to break it</h3><p>Start the call and test these four things:</p><ol><li>Ask to book a visit after hours</li><li>Say you're calling from outside the service area</li><li>Ask to speak to a person</li><li>Ask something it shouldn't answer, like a price it hasn't been given</li></ol><p>Prefer your phone? Call the demo line: <a href="tel:[YOUR RETELL DEMO NUMBER]">[YOUR RETELL DEMO NUMBER]</a></p></div>
 <div class="flow" aria-label="What happens on each call">
 <div><b>Call comes in</b><span>Phone or website</span></div><em>↓</em>
 <div><b>AI receptionist answers</b><span>Uses your hours, services and tone</span></div><em>↓</em>
 <div><b>Books, answers or hands off</b><span>Checks your calendar, escalates when needed</span></div><em>↓</em>
 <div><b>Summary and follow-up</b><span>Call summary, outcome and next steps sent to your tools</span></div>
-</div>
+</div></div>
 </div>
 </div></section>
 
@@ -241,6 +288,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 <p class="sub">One setup fee, then a monthly plan. Call usage and tool costs are discussed up front.</p>
 <div class="deal offer-only"><strong>Launch offer ends 18 December</strong>
 <div class="cd" aria-label="Time left on the offer"><div><span id="d">0</span><small>days</small></div><div><span id="h">0</span><small>hours</small></div><div><span id="m">0</span><small>mins</small></div><div><span id="s">0</span><small>secs</small></div></div></div>
+<div class="card pilot"><span class="pilot-tag">Start here</span><h3>30-day pilot</h3><div class="pilot-price">$499 one-off, includes setup</div><p>Prove it on your own calls before you commit.</p><ul><li>One location and one call window, such as after hours</li><li>Built around your hours, services and booking rules</li><li>You test and approve it before it goes live</li><li>Weekly report of every call it handled</li><li>One success measure we agree before launch</li></ul><p class="pilot-note">If the pilot misses the agreed measure, you stop. No monthly fee, and I switch your calls back the way they were.</p><a class="button" href="https://calendly.com/daisiautomate">Book a pilot call</a></div>
 <div class="price">
 <div class="card"><h3>Receptionist</h3>
 <div class="amt"><span class="was offer-only">$499</span><span class="v" data-o="$209" data-r="$499">$209</span> <small>setup</small><span class="save offer-only">Launch offer</span></div>
@@ -258,7 +306,21 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 <ul><li>Multiple locations or lines</li><li>Custom integrations</li><li>Advanced workflows</li><li>Priority support</li></ul>
 <a class="button button-outline" href="https://calendly.com/daisiautomate">Book a call</a></div>
 </div>
+<p class="usage-note">Usage, in writing: each monthly plan includes [my included minutes]. Extra minutes are [my overage rate]. You get an alert before you reach your limit, and I'll show you your estimated bill at normal and busy volumes before you sign.</p>
 </div></section>
+
+<section><div class="wrap">
+<span class="eyebrow">Who you'll work with</span><div class="founder"><img src="[PATH TO YOUR PHOTO]" alt="Daisi, founder"><div><h3>One person, accountable from start to finish</h3><p>I'm Daisi. I set up every receptionist personally: I learn your business, build it, test it with you, and check your calls every week after launch.</p><p>No ticket queue and no rotating account managers. If something needs fixing, you message me and I fix it.</p><div class="founder-links"><a href="mailto:daisifaithayomide001@gmail.com">daisifaithayomide001@gmail.com</a><a href="tel:[YOUR RETELL DEMO NUMBER]">[YOUR RETELL DEMO NUMBER]</a></div></div></div>
+</div></section>
+
+<section class="alt"><div class="wrap"><span class="eyebrow">What you can hold me to</span><h2>What you can hold me to</h2><div class="commitments">
+<div class="card"><h3>Honest with your callers</h3><p>It says it's a virtual assistant, uses only information you approved, and offers a person whenever it's asked.</p></div>
+<div class="card"><h3>Your team stays in charge</h3><p>It covers overflow and after hours. Staff keep the calls they can take.</p></div>
+<div class="card"><h3>Nothing goes live untested</h3><p>You approve the call flow and test the backup route before launch.</p></div>
+<div class="card"><h3>No surprise bills</h3><p>Fees and usage in writing. No price or contract change without your agreement.</p></div>
+<div class="card"><h3>Mistakes fixed in the open</h3><p>If my setup causes an error, I list the affected calls, help you follow up, fix it, retest and explain what changed.</p></div>
+<div class="card"><h3>Easy to leave</h3><p>Month-to-month after the pilot. If you go, I restore your call routing and help you export your data.</p></div>
+</div></div></section>
 
 <section class="alt" id="faq"><div class="wrap">
 <span class="eyebrow">FAQ</span>
@@ -268,14 +330,19 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px}
 <details><summary>What happens when it can’t answer something?</summary><p>It doesn’t guess. It takes a message, flags it to you, or transfers the call during business hours.</p></details>
 <details><summary>Do I need to change my phone number?</summary><p>No. We connect to your existing number or set up call forwarding, depending on your phone provider.</p></details>
 <details><summary>Which tools does it connect to?</summary><p>Common calendars, CRMs and Notion. Tell us what you use on the call and we’ll confirm it’s supported.</p></details>
-<details><summary>How long does setup take?</summary><p>[Add your timeline here]. Most of the time goes into learning your business and testing.</p></details>
+<!-- Reminder: for the tools FAQ above, list only tools that have been tested. -->
+<details><summary>How long does setup take?</summary><p>Most businesses go live on one call window in 7 to 10 days. Most of that time goes into learning your business and testing it with you. Nothing goes live until you approve it.</p></details>
+<details><summary>What if it doesn't work for us?</summary><p>That's what the 30-day pilot is for. We agree one success measure before launch. If the pilot misses it, you stop, pay no monthly fee, and I switch your calls back the way they were.</p></details>
+<details><summary>Do you record calls?</summary><p>Calls can be recorded and transcribed so you can review them and so I can improve the receptionist. Every call opens by saying it's a virtual assistant and that the call may be recorded. We agree before launch what's kept, who can see it, and for how long.</p></details>
+<details><summary>What are your support hours, and who do I contact?</summary><p>You contact me directly. I'm available Monday to Friday, 9am to 5pm US Eastern time. Outside those hours, a backup route forwards calls to your chosen number if anything fails, and I'm alerted at once.</p></details>
+<details><summary>Will it replace my receptionist or front desk?</summary><p>No. It covers the calls your team can't reach: overflow, lunch breaks and after hours. Your team keeps every call they can take.</p></details>
 </div>
 </div></section>
 
 <section class="cta"><div class="wrap">
-<h2>See it answer a call for your business</h2>
+<h2>Find out how many calls you're missing</h2>
 <p>Book a short call and we’ll walk through your hours, services and workflow.</p>
-<a class="button" href="https://calendly.com/daisiautomate">Book a call</a>
+<a class="button" href="mailto:daisifaithayomide001@gmail.com?subject=AUDIT&amp;body=Business%20name%3A%0D%0AWebsite%3A%0D%0APhone%20number%3A%0D%0AOpening%20hours%3A%0D%0ABooking%20system%3A">Get your complimentary missed-call audit</a>
 </div></section>
 </main>
 <footer><div class="wrap">
